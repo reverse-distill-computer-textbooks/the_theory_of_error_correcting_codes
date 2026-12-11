@@ -1,0 +1,122 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "Chapter 1. From linear subspaces to decoders",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "Chapter 2. Codes beyond subspaces: designs and orthogonality",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "Chapter 3. A two-error BCH decoder built in GF(16)",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "Chapter 4. Finite-field structure for code arithmetic",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "Chapter 5. Weight profiles, duality, and the character transform",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "Chapter 6. From distance statistics to designs and perfect packings",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "Chapter 7. Building cyclic codes with polynomial arithmetic",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "Chapter 8. Projections and a finite Fourier transform for cyclic codes",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "Chapter 9. What BCH codes guarantee and how to decode them",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "Chapter 10. Reed–Solomon codes and the Justesen concatenation idea",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "Chapter 11. Codes that attain the Singleton bound",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "Chapter 12. Alternant constructions and algebraic decoding",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "Chapter 13. Reed–Muller evaluation codes and finite geometry",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "Chapter 14. First-order Reed–Muller codes and correlation",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "Chapter 15. Quadratic Reed–Muller codes and nonlinear families",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "Chapter 16. Codes from quadratic residues",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "Chapter 17. How large can a code be?",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "Chapter 18. Building codes from component codes",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "Chapter 19. Self-duality through polynomial symmetries",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "Chapter 20. The Golay families and their symmetries",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "Chapter 21. A common language for finite distance and symmetry",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "Appendix A. Reading the historical code tables",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "Appendix B. Working with finite geometries",
+    "part": "Appendices"
+  }
+]

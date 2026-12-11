@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="t d">
+<title id="t">Two ways to prove facts about a code</title><desc id="d">Primal code to dual weights by character orthogonality, and polynomial samples to erasure recovery by counting roots.</desc>
+<rect width="720" height="220" rx="16" fill="#eff6ff"/><g font-family="system-ui, sans-serif" fill="#12304e" font-size="20">
+<text x="28" y="42" font-weight="bold">Two different witnesses</text>
+<text x="28" y="93">Primal weights</text><text x="237" y="93">→ character sum →</text><text x="484" y="93">Dual weights</text>
+<text x="28" y="145">Known samples</text><text x="237" y="145">→ interpolate →</text><text x="484" y="145">Erased symbols</text>
+<text x="28" y="190" font-size="15">Orthogonality proves the first step; a root bound proves uniqueness in the second.</text></g></svg>
